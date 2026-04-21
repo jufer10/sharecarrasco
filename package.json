@@ -1,15 +1,15 @@
 {
-  "name": "share.carrasco.lat",
-  "version": "1.0.0",
-  "main": "main.js",
-  "type": "module",
-  "scripts": {
-    "run": "node main.js"
-  },
-  "author": "",
-  "license": "ISC",
-  "description": "",
-  "dependencies": {
-    "express": "^5.2.1"
-  }
+    "name": "share.carrasco.lat",
+    "version": "1.0.0",
+    "main": "main.js",
+    "type": "module",
+    "scripts": {
+        "start": "node main.js"
+    },
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "dependencies": {
+        "express": "^5.2.1"
+    }
 }
